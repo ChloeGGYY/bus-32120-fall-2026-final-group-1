@@ -13,3 +13,6 @@ __pycache__/
 # video recordings
 *.mp4
 *.mov
+
+# course slides are the instructor's material; keep them local, never publish in this public repo
+course_materials/
