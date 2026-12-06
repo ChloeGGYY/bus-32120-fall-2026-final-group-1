@@ -1,0 +1,15 @@
+# raw downloads are large and reproducible from the notebook
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+# trip-level summer 2025 detail is ~110 MB (over GitHub's file limit); the notebook rebuilds it in ~5 min
+data/processed/s3_trips_summer2025.parquet
+# local SQLite database built by the SQL notebook (rebuildable)
+*.db
+# notebook noise
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+# video recordings
+*.mp4
+*.mov
