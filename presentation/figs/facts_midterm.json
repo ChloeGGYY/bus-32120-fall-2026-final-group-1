@@ -1,0 +1,110 @@
+{
+ "annual": [
+  {
+   "year": 2014,
+   "member": 1663394.0,
+   "casual": 791240.0,
+   "rides": 2454634.0,
+   "casual_share": 0.322,
+   "days_in_data": 363
+  },
+  {
+   "year": 2015,
+   "member": 2253363.0,
+   "casual": 929873.0,
+   "rides": 3183236.0,
+   "casual_share": 0.292,
+   "days_in_data": 365
+  },
+  {
+   "year": 2016,
+   "member": 2736860.0,
+   "casual": 858473.0,
+   "rides": 3595333.0,
+   "casual_share": 0.239,
+   "days_in_data": 366
+  },
+  {
+   "year": 2017,
+   "member": 2992142.0,
+   "casual": 836861.0,
+   "rides": 3829003.0,
+   "casual_share": 0.219,
+   "days_in_data": 365
+  },
+  {
+   "year": 2018,
+   "member": 2924855.0,
+   "casual": 677887.0,
+   "rides": 3602742.0,
+   "casual_share": 0.188,
+   "days_in_data": 365
+  },
+  {
+   "year": 2019,
+   "member": 2937367.0,
+   "casual": 880637.0,
+   "rides": 3818004.0,
+   "casual_share": 0.231,
+   "days_in_data": 365
+  },
+  {
+   "year": 2020,
+   "member": 1796701.0,
+   "casual": 1318095.0,
+   "rides": 3114796.0,
+   "casual_share": 0.423,
+   "days_in_data": 273
+  },
+  {
+   "year": 2021,
+   "member": 3066058.0,
+   "casual": 2529005.0,
+   "rides": 5595063.0,
+   "casual_share": 0.452,
+   "days_in_data": 365
+  },
+  {
+   "year": 2022,
+   "member": 3345685.0,
+   "casual": 2322032.0,
+   "rides": 5667717.0,
+   "casual_share": 0.41,
+   "days_in_data": 365
+  },
+  {
+   "year": 2023,
+   "member": 3660698.0,
+   "casual": 2059179.0,
+   "rides": 5719877.0,
+   "casual_share": 0.36,
+   "days_in_data": 365
+  },
+  {
+   "year": 2024,
+   "member": 3708926.0,
+   "casual": 2151695.0,
+   "rides": 5860621.0,
+   "casual_share": 0.367,
+   "days_in_data": 366
+  },
+  {
+   "year": 2025,
+   "member": 3553489.0,
+   "casual": 1999475.0,
+   "rides": 5552964.0,
+   "casual_share": 0.36,
+   "days_in_data": 365
+  },
+  {
+   "year": 2026,
+   "member": 3190791.0,
+   "casual": 1837770.0,
+   "rides": 5028561.0,
+   "casual_share": 0.365,
+   "days_in_data": 273
+  }
+ ],
+ "ebike_share_2025": 0.631,
+ "corr_temp_rides": 0.81
+}
