@@ -16,3 +16,7 @@ __pycache__/
 
 # course slides are the instructor's material; keep them local, never publish in this public repo
 course_materials/
+
+# the rubric asks for the deck as PDF, not .pptx; the editable deck stays local
+*.pptx
+~$*.pptx

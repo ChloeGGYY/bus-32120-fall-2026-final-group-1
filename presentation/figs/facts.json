@@ -1,0 +1,76 @@
+{
+ "forecast_r2": 0.865,
+ "forecast_mae": 2689,
+ "forecast_test_mean": 16585,
+ "naive_mae": 8140,
+ "coef": {
+  "temp_mean_f": 357.0,
+  "is_hot_day": -3647.0,
+  "precip_in": -4573.0,
+  "is_rainy": -2951.0,
+  "wind_max_kmh": -67.0,
+  "snow_cm": 700.0,
+  "is_weekend": -369.0,
+  "warm_weekend": 4498.0,
+  "is_event_day": 926.0,
+  "season_spring": -1155.0,
+  "season_summer": 345.0,
+  "season_winter": -3454.0
+ },
+ "clf": {
+  "accuracy": 0.705,
+  "precision": 0.046,
+  "recall": 0.725,
+  "ROC AUC": 0.797
+ },
+ "conf": [
+  [
+   232006,
+   97088
+  ],
+  [
+   1774,
+   4676
+  ]
+ ],
+ "rain_table": {
+  "0": {
+   "<32\u00b0F": 4897.0,
+   "32\u201350\u00b0F": 10677.0,
+   "50\u201365\u00b0F": 20702.0,
+   "65\u201380\u00b0F": 26843.0,
+   "80\u00b0F+": 25731.0
+  },
+  "1": {
+   "<32\u00b0F": 3080.0,
+   "32\u201350\u00b0F": 7368.0,
+   "50\u201365\u00b0F": 14007.0,
+   "65\u201380\u00b0F": 21815.0,
+   "80\u00b0F+": 23280.0
+  }
+ },
+ "dispatch": {
+  "all hours": {
+   "logistic model": 9.3,
+   "yesterday's outflow": 7.5,
+   "random busy stations": 1.8
+  },
+  "weekday rush hours": {
+   "logistic model": 23.5,
+   "yesterday's outflow": 18.3,
+   "random busy stations": 4.4
+  }
+ },
+ "type_counts": {
+  "balanced": 227,
+  "home": 124,
+  "workplace": 75,
+  "downtown_core": 25
+ },
+ "panel_rows": 984984,
+ "stations": 451,
+ "last_index": {
+  "Divvy": 162.0,
+  "CTA rail": 68.0
+ }
+}
