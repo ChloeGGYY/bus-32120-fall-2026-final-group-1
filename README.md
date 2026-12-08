@@ -14,7 +14,7 @@ This final project extends our midterm. The midterm analysis (data acquisition, 
 | Station types from k-means clustering | `divvy_final.ipynb` section 10 | done |
 | Model 2: logistic regression predicting which station runs dry in the next hour | `divvy_final.ipynb` section 11 | done |
 | Updated introduction, hypotheses and conclusions | `divvy_final.ipynb` sections 1 and 12 | done |
-| Presentation deck (PDF) | `presentation/` | to do |
+| Presentation deck (PDF) | [`presentation/Divvy_final_presentation.pdf`](presentation/Divvy_final_presentation.pdf) | done |
 
 Sections 1–6 of `divvy_final.ipynb` are the midterm analysis. Everything added for the final is labelled **[FINAL]**, including two small corrections to midterm code (a third rider type the midterm dropped, and one chart that used pandas' built-in plotting).
 
@@ -24,6 +24,8 @@ Sections 1–6 of `divvy_final.ipynb` are the midterm analysis. Everything added
 |---|---|
 | `divvy_final.ipynb` | Main polished notebook: introduction, data, cleaning, features, EDA, SQL, models, conclusions |
 | `divvy_sql.ipynb` | All SQL queries, run with `sqlite3`, each with what / how / why and a summary of its output |
+| `presentation/Divvy_final_presentation.pdf` | Slides for the 6-minute in-class presentation (slides 18–20 are an appendix for questions) |
+| `presentation/figs/` | Chart images used in the slides |
 | `data/processed/` | Cached API and S3 pulls so the notebooks run in under a minute |
 
 ## How to run
